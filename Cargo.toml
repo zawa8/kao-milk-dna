@@ -1,0 +1,8 @@
+[package]
+name = "kao-milk-dna"
+version = "0.1.0"
+edition = "2021"
+description = "rust4 dna encoding and decoding using gnit4 16-glyph system"
+license = "MIT"
+
+[dependencies]
