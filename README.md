@@ -1,2 +1,16 @@
-# kao-milk-dna
-this repo mxps kao milk dna tu gnit4/xskii4.
+name: rust4 ci
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run tests
+        run: cargo test --verbose
+        
